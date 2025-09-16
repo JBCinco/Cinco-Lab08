@@ -1,0 +1,39 @@
+const int buttonPin = 2;
+int buttonState = 0;
+
+void setup() {
+  
+pinMode(buttonPin, INPUT_PULLUP);
+pinMode(7, OUTPUT);  //sets pin
+pinMode(6, OUTPUT);  //sets pin
+pinMode(5, OUTPUT);  //sets pin
+}
+
+void loop() {
+  
+  
+  buttonState = digitalRead(buttonPin);
+  
+  if (buttonState == LOW) {
+    digitalWrite(7, LOW);  //turns off LED
+    digitalWrite(6, LOW);  //turns off LED
+    digitalWrite(5, LOW);  //turns off LED
+    
+  } else {
+  
+  digitalWrite(7, HIGH); // sets the digital pin 7 on
+  delay(1000);            // waits for a second
+  digitalWrite(7, LOW);  // sets the digital pin 7 off
+  delay(1000);            // waits for a second
+
+  digitalWrite(6, HIGH); // sets the digital pin 6 on
+  delay(1000);            // waits for a second
+  digitalWrite(6, LOW);  // sets the digital pin 6 off
+  delay(1000);            // waits for a second
+
+  digitalWrite(5, HIGH); // sets the digital pin 5 on
+  delay(1000);            // waits for a second
+  digitalWrite(5, LOW);  // sets the digital pin 5 off
+  delay(1000);            // waits for a second
+  }
+}
